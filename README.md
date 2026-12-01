@@ -65,17 +65,17 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C439%20hrs%2010%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C442%20hrs%2056%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-206%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-207%20hrs%2030%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 604.3 kB Used in GitHub's Storage 
+> 📦 604.7 kB Used in GitHub's Storage 
  > 
-> 🏆 499 Contributions in the Year 2026
+> 🏆 500 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -86,21 +86,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                252 commits         █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
-🌆 Daytime                551 commits         ██████████░░░░░░░░░░░░░░░   40.81 % 
-🌃 Evening                498 commits         █████████░░░░░░░░░░░░░░░░   36.89 % 
-🌙 Night                  49 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+🌞 Morning                252 commits         █████░░░░░░░░░░░░░░░░░░░░   18.63 % 
+🌆 Daytime                553 commits         ██████████░░░░░░░░░░░░░░░   40.87 % 
+🌃 Evening                499 commits         █████████░░░░░░░░░░░░░░░░   36.88 % 
+🌙 Night                  49 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   148 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
-Tuesday                  174 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
-Wednesday                417 commits         ████████░░░░░░░░░░░░░░░░░   30.89 % 
-Thursday                 134 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
-Friday                   171 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
-Saturday                 137 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-Sunday                   169 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
+Monday                   150 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
+Tuesday                  174 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.86 % 
+Wednesday                417 commits         ████████░░░░░░░░░░░░░░░░░   30.82 % 
+Thursday                 134 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
+Friday                   171 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.64 % 
+Saturday                 137 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
+Sunday                   170 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
 ```
 
 
@@ -110,53 +110,54 @@ Sunday                   169 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Go                       7 hrs 39 mins       ████████░░░░░░░░░░░░░░░░░   31.20 % 
-JavaScript               4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.61 % 
-Markdown                 4 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
-Image (png)              4 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
-Other                    54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
+Go                       9 hrs 10 mins       ███████████░░░░░░░░░░░░░░   45.47 % 
+Markdown                 6 hrs 28 mins       ████████░░░░░░░░░░░░░░░░░   32.09 % 
+JavaScript               2 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+PowerShell               51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
+Python                   41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
 
 🔥 Editors: 
-ZCode                    11 hrs 30 mins      ████████████░░░░░░░░░░░░░   46.89 % 
-Zed                      8 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   33.08 % 
-Obsidian                 4 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.61 % 
-Codex Vscode             50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Zed                      9 hrs 35 mins       ████████████░░░░░░░░░░░░░   47.54 % 
+Obsidian                 6 hrs 14 mins       ████████░░░░░░░░░░░░░░░░░   30.89 % 
+ZCode                    3 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
+Codex Vscode             37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
+OMP                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🐱‍💻 Projects: 
-_build                   7 hrs 4 mins        ███████░░░░░░░░░░░░░░░░░░   28.84 % 
-witness-go               4 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
-个人图书馆                    3 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
-Work                     3 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
-draft-d5c23e92-99cb-4ad4-3 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+个人图书馆                    6 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   29.94 % 
+witness-go               4 hrs 47 mins       ██████░░░░░░░░░░░░░░░░░░░   23.69 % 
+draft-d5c23e92-99cb-4ad4-3 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
+Work                     3 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
+sentinel-go              1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
 
 💻 Operating System: 
-Windows                  24 hrs 32 mins      █████████████████████████   100.00 % 
+Windows                  20 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 47 mins (60.28%)
+⏱ AI Coding Time: 7 hrs 11 mins (35.62%)
 
-✍️ 7,532 lines written by AI, 1,057 lines written by hand (87.69% AI-written)
+✍️ 6,449 lines written by AI, 1,213 lines written by hand (84.17% AI-written)
 
-🔤 7,397,322 Input Tokens, 1,215,657 Output Tokens
+🔤 4,935,488 Input Tokens, 871,954 Output Tokens
 
-💵 $284.97 Estimated AI Cost This Week
+💵 $174.01 Estimated AI Cost This Week
 
-🧠 91 AI Sessions, 54 AI Prompts
+🧠 119 AI Sessions, 47 AI Prompts
 
-ZCode                    7,257 lines         ████████████████████████░   96.35 % 
-GPT                      212 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
-OMP                      63 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+ZCode                    6,386 lines         █████████████████████████   99.02 % 
+OMP                      63 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 87.69% of written lines came from AI
-📚 Verbose Prompter — average 6,034 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 12.76% of changed lines were hand-edited
+🤖 AI-Driven — 84.17% of written lines came from AI
+📚 Verbose Prompter — average 5,736 characters per prompt
+🎯 One-Shot Prompter — average 0 prompts per session
+🚀 High AI Trust — 16.45% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Go** 
@@ -176,7 +177,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/imicola/imicola/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 00:35:51 UTC
+ Last Updated on 01/12/2026 08:41:03 UTC
 <!--END_SECTION:waka-->
 
 </details>
