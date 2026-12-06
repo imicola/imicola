@@ -3,184 +3,93 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/imicola?tab=repositories">项目 / Projects</a> &nbsp;·&nbsp;
+  <a href="https://imicola.cn/work">作品集 / Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/imicola?tab=repositories">仓库 / Repositories</a> &nbsp;·&nbsp;
   <a href="https://github.com/imicola/Questions-and-Impressions">笔记 / Notes</a> &nbsp;·&nbsp;
-  <a href="mailto:imicola@outlook.com">联系 / Say hello</a>
+  <a href="mailto:imicola@outlook.com">联系 / Email</a>
 </p>
 
 # 你好，我是 Imicola。
 
-软件工程学生，写代码，也记录从「能运行」到「弄明白」的过程。
+软件工程本科生（2028 届），当前专注 **Go、Kubernetes 控制面研发、Linux 系统诊断与研发型 SRE**，喜欢把系统从“能跑起来”一步步做到“能讲清状态机、并发边界与故障恢复”。
 
-从 C++ 和算法题出发，慢慢走向 Go、后端开发与自己的小工具。这里放着我的练习、实验，以及一些想认真做好的东西。
+> 把不确定性关进状态机，把结论落在可复现的测试与实测证据里。
 
-> 把好奇心写成代码，把问题留给下一次迭代。
+## 01 / 当前聚焦
 
-## 01 / 正在探索
+- **Kubernetes 控制面与可靠性工程** — `client-go` / `controller-runtime`、乐观锁 CAS 并发控制、Lease 主备接管、PDB 驱逐保护与最小权限 RBAC。
+- **Linux 观测与故障诊断** — `cgroup v2`、宿主机 CPU PSI、`/proc` 指标解析、Prometheus / Nightingale 告警现场留存与离线回放。
+- **工程协作与自动化交付** — 存量仓库安全与竞态审计、跨平台 Go CLI/TUI 重构与 GitHub Actions 自动化打包发布。
 
-- **Go 与后端开发** — 在实际项目里理解接口、数据与服务之间的关系。
-- **C++ 与算法** — 保持解题，也把思路整理成可以回看的笔记。
-- **工具与知识管理** — 尝试让记录、检索和日常使用变得更顺手。
+## 02 / 核心项目
 
-## 02 / 项目切片
+### [Sentinel-Go ↗](https://github.com/imicola/sentinel-go)
 
-### [Notebit ↗](https://github.com/imicola/notebit)
+Kubernetes 节点池滚动维护控制器（[维护控制器模块 ↗](https://github.com/imicola/sentinel-go/tree/master/module/maintenance-controller)）与配套实验负载。围绕生产集群节点维护中的并发超发、误驱逐、主备切换与崩溃重入风险构建可靠闭环：
 
-本地优先的 Markdown 笔记应用，把写作、知识连接与 AI 检索放在一起。一次关于个人知识管理的工具实验。
+- 基于单一版本化 ConfigMap 与 `APIReader` 直读实现节点池并发预算的 `resourceVersion` 乐观锁 CAS（含双协程屏障 `409 Conflict` 红队反例）；
+- 实现受控 cordon、Pod UID 前置校验、PDB `429` 持久化冷却门、`UncordonIntent` 崩溃幂等归还，以及 `LeaderElection` Lease 双副本主备接管；
+- 按最小权限拆分 ClusterRole 与命名空间级 Role，完成全包 `go test -race` 回归与本地多节点 `kind` 集群端到端实测。
 
-`Go` `Wails` `React` `SQLite` · AI 辅助开发项目
+`Go` `Kubernetes` `controller-runtime` `RBAC` `Lease HA` `Prometheus`
 
-### [Smart Study Room ↗](https://github.com/imicola/smart-study-room)
+### [Witness-Go ↗](https://github.com/imicola/witness-go)
 
-面向高校共享自习室的预约与管理平台。团队课程项目，参与用户与权限模块、总体架构和协作整合。
+面向 Linux 服务长尾延迟的旁路现场留存与离线回放工具，解决“告警到达时瞬时故障现场已被冲刷”的排障痛点：
 
-`Go` `Vue` `PostgreSQL` `Redis` · 团队课程设计
+- 单一 Owner 协程独占定长环形缓冲、前后窗任务与写盘后置去重状态，独立协程轮询 Nightingale 游标并由关闭屏障收口，全程无锁通过 `-race`；
+- 同一时间窗关联容器 `cgroup v2` 节流增量与宿主机 CPU PSI，通过 `(Target, RunID)` 防负增量/计数重置，拆分容器配额限流与宿主资源争用；
+- 同目录临时文件原子落盘与 `DisallowUnknownFields` 严格离线重读，并独立实现 `replay.Judge` 同轮 `ScrapedAt` 校验拦截探测器失联引发的假恢复。
+
+`Go` `Linux` `cgroup v2` `PSI` `Nightingale` `Prometheus`
 
 ### [Questions & Impressions ↗](https://github.com/imicola/Questions-and-Impressions)
 
-从一道题到一种思路。收录 C++、算法竞赛的习题与学习笔记，也是这个主页最初的起点。
+C++ 与算法竞赛解题笔记，记录从算法基础出发一路走向系统工程的起点。
 
-`C++` `Algorithms` `Learning notes` · 原 LuoGutest
+`C++` `Algorithms` `Learning Notes`
 
-[查看其他仓库 →](https://github.com/imicola?tab=repositories)
+## 03 / 开源贡献
 
-## 03 / 常用工具
+### [Glassous/BetterHRBUST ↗](https://github.com/Glassous/BetterHRBUST) · 核心维护者（15 Merged PRs）
 
-**写代码** &nbsp; Go · C++ · Python<br />
-**做项目** &nbsp; Git · VS Code · Windows / WSL
+参与多端校园教务增强工具的架构演进、安全加固与自动化发布：
 
-### 也在这些地方解题
+- **Go 共享核心与 CLI/TUI 重构**（[#34](https://github.com/Glassous/BetterHRBUST/pull/34) / [#35](https://github.com/Glassous/BetterHRBUST/pull/35)）：抽离共享 `core/` 模块并整合 CLI/TUI 与 Windows 安装包；
+- **全仓安全与竞态审计**（[#14](https://github.com/Glassous/BetterHRBUST/pull/14)）：完成 42 项安全与并发问题修复（含本地反代 `Host`/`Origin` 校验防 DNS Rebinding、CI Actions 版本锁定等）；
+- **Linux 适配与自动化 Release CD**（[#27](https://github.com/Glassous/BetterHRBUST/pull/27)）：补齐跨平台 CLI 修复、deb/rpm 打包与自动化发布流水线。
 
-[Codeforces](https://codeforces.com/profile/imicola) &nbsp; / &nbsp;
-[洛谷](https://www.luogu.com.cn/user/1422275) &nbsp; / &nbsp;
-[牛客](https://ac.nowcoder.com/acm/contest/profile/693475085)
+### [voyager-crew/voyager ↗](https://github.com/voyager-crew/voyager) · Contributor
 
-## 04 / 开发足迹
+- **前端渲染缺陷修复**（[#149](https://github.com/voyager-crew/voyager/pull/149)）：修复切换分屏时文件夹重复渲染问题并合入上游主干。
 
-一些自动记录的日常切片，展开可以查看最近的编码统计。
+## 04 / 技术栈与刷题主页
 
-<details>
-<summary><b>打开开发日志 / WakaTime</b></summary>
+- **主力栈**：Go · Kubernetes · Linux · Docker · Prometheus / Nightingale · PostgreSQL · GitHub Actions · C++
+- **算法主页**：[Codeforces](https://codeforces.com/profile/imicola) &nbsp;/&nbsp; [洛谷](https://www.luogu.com.cn/user/1422275) &nbsp;/&nbsp; [牛客](https://ac.nowcoder.com/acm/contest/profile/693475085)
 
+## 05 / 数据统计
 
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C451%20hrs%2011%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-213%20hrs%2036%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 606.6 kB Used in GitHub's Storage 
- > 
-> 🏆 570 Contributions in the Year 2026
- > 
-> 💼 Opted to Hire
- > 
-> 📜 22 Public Repositories 
- > 
-> 🔑 1 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                264 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.93 % 
-🌆 Daytime                597 commits         ██████████░░░░░░░░░░░░░░░   40.56 % 
-🌃 Evening                551 commits         █████████░░░░░░░░░░░░░░░░   37.43 % 
-🌙 Night                  60 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 % 
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday                   163 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-Tuesday                  201 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
-Wednesday                435 commits         ███████░░░░░░░░░░░░░░░░░░   29.55 % 
-Thursday                 160 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
-Friday                   183 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
-Saturday                 141 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
-Sunday                   189 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Shanghai
-
-💬 Programming Languages: 
-Markdown                 6 hrs 55 mins       ██████████░░░░░░░░░░░░░░░   40.53 % 
-Go                       5 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   33.71 % 
-JavaScript               1 hr 32 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
-Other                    54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
-Text                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-
-🔥 Editors: 
-Obsidian                 9 hrs 15 mins       ██████████████░░░░░░░░░░░   54.12 % 
-Zed                      5 hrs 37 mins       ████████░░░░░░░░░░░░░░░░░   32.85 % 
-ZCode                    55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
-OMP                      49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
-Codex Vscode             28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
-
-🐱‍💻 Projects: 
-个人图书馆                    6 hrs 38 mins       ██████████░░░░░░░░░░░░░░░   38.87 % 
-sentinel-go              5 hrs 50 mins       █████████░░░░░░░░░░░░░░░░   34.15 % 
-internship_hunter        2 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
-draft-aa66f1bd-7bf9-43c0-40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
-witness-go               29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
-
-💻 Operating System: 
-Windows                  17 hrs 6 mins       █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 7 hrs 26 mins (43.48%)
-
-✍️ 3,530 lines written by AI, 748 lines written by hand (82.52% AI-written)
-
-🔤 5,162,249 Input Tokens, 604,525 Output Tokens
-
-💵 $180.58 Estimated AI Cost This Week
-
-🧠 129 AI Sessions, 45 AI Prompts
-
-GLM                      3,013 lines         █████████████████████░░░░   85.23 % 
-GPT                      307 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.68 % 
-ZCode                    206 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
-OMP                      9 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 82.52% of written lines came from AI
-📝 Concise Prompter — average 467 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 18.04% of changed lines were hand-edited
-```
-
-**I Mostly Code in Go** 
-
-```text
-Go                       6 repos             ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
-TypeScript               5 repos             █████░░░░░░░░░░░░░░░░░░░░   19.23 % 
-Python                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
-Vue                      2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/imicola/imicola/main/assets/bar_graph.png)
-
-
- Last Updated on 06/12/2026 00:24:08 UTC
-<!--END_SECTION:waka-->
-
-</details>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="top">
+        <img src="https://github-readme-stats-fast.vercel.app/api?username=imicola&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+      </td>
+      <td align="center" valign="top">
+        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=imicola&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        <img src="https://streak-stats.demolab.com?user=imicola&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+      </td>
+      <td align="center" valign="top">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=imicola&theme=tokyonight&utcOffset=8" alt="Productive Time" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -190,6 +99,8 @@ Rust                     1 repo              █░░░░░░░░░░�
 </p>
 
 <p align="center">
+  <a href="https://imicola.cn/work">imicola.cn/work</a>
+  &nbsp; / &nbsp;
   <a href="mailto:imicola@outlook.com">imicola@outlook.com</a>
   &nbsp; / &nbsp;
   <a href="https://github.com/imicola">@imicola</a>
