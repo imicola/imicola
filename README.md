@@ -9,10 +9,9 @@
   <a href="mailto:imicola@outlook.com"><img src="https://img.shields.io/badge/Email-imicola@outlook.com-171b20?style=flat-square&labelColor=8ebfae" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <b>Go · Kubernetes 控制面 · Linux 诊断与可靠性工程</b><br />
-  <sub>软件工程在读，关注系统边界、可复现验证与开源协作。</sub>
-</p>
+### About
+
+你好，我是 imicola 喵，软件工程学生，正在走集群与SRE方向，同时也是开源爱好者与vibe coding爱好者。
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go,kubernetes,linux,docker,prometheus,postgres,cpp,git,githubactions&theme=dark" alt="Tech Stack" />
@@ -56,11 +55,11 @@
         <sub>核心维护者 · 15 Merged PRs（Go 核心与 CLI/TUI、安全审计、Linux CD）</sub>
       </td>
       <td align="center" width="50%">
-        <a href="https://github.com/voyager-crew/voyager/pull/149">
-          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=voyager-crew&repo=voyager&bg_color=171b20&title_color=ff915e&text_color=f2eee5&icon_color=8ebfae&border_color=3c4148" alt="voyager-crew/voyager" />
+        <a href="https://github.com/imicola/mygo-md3e">
+          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=imicola&repo=mygo-md3e&bg_color=171b20&title_color=ff915e&text_color=f2eee5&icon_color=8ebfae&border_color=3c4148" alt="imicola/mygo-md3e" />
         </a>
         <br />
-        <sub>Contributor · PR #149 修复分屏切换重复渲染</sub>
+        <sub>纯 Go 零 CGO 的 MyGo Material Design 3 Expressive 组件库</sub>
       </td>
     </tr>
   </table>
